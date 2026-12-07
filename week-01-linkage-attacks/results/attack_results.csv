@@ -1,0 +1,37 @@
+release,person,candidate_count,possible_diagnoses,unique_linkage,diagnosis_inferred
+A_exact,Alice,1,Flu,True,True
+A_exact,Ben,1,Flu,True,True
+A_exact,Cora,1,Flu,True,True
+A_exact,Dan,1,Flu,True,True
+A_exact,Ema,1,Flu,True,True
+A_exact,Farid,1,Asthma,True,True
+A_exact,Gia,1,Flu,True,True
+A_exact,Hao,1,Migraine,True,True
+A_exact,Imani,1,Flu,True,True
+A_exact,Jon,1,Asthma,True,True
+A_exact,Kei,1,Migraine,True,True
+A_exact,Lina,1,Asthma,True,True
+B_age_bands,Alice,2,Flu,False,True
+B_age_bands,Ben,2,Flu,False,True
+B_age_bands,Cora,2,Flu,False,True
+B_age_bands,Dan,2,Flu,False,True
+B_age_bands,Ema,2,Flu,False,True
+B_age_bands,Farid,2,"Asthma, Migraine",False,False
+B_age_bands,Gia,2,Flu,False,True
+B_age_bands,Hao,2,"Asthma, Migraine",False,False
+B_age_bands,Imani,2,"Flu, Migraine",False,False
+B_age_bands,Jon,2,Asthma,False,True
+B_age_bands,Kei,2,"Flu, Migraine",False,False
+B_age_bands,Lina,2,Asthma,False,True
+C_age_bands_district,Alice,4,Flu,False,True
+C_age_bands_district,Ben,4,Flu,False,True
+C_age_bands_district,Cora,4,Flu,False,True
+C_age_bands_district,Dan,4,Flu,False,True
+C_age_bands_district,Ema,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Farid,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Gia,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Hao,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Imani,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Jon,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Kei,4,"Asthma, Flu, Migraine",False,False
+C_age_bands_district,Lina,4,"Asthma, Flu, Migraine",False,False

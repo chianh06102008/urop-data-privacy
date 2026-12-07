@@ -1,0 +1,10 @@
+release,query,true_count,lower,upper,width,exact
+A_exact,Q1,4,4,4,0,True
+A_exact,Q2,2,2,2,0,True
+A_exact,Q3,3,3,3,0,True
+B_age_bands,Q1,4,4,4,0,True
+B_age_bands,Q2,2,0,4,4,False
+B_age_bands,Q3,3,3,3,0,True
+C_age_bands_district,Q1,4,4,4,0,True
+C_age_bands_district,Q2,2,0,4,4,False
+C_age_bands_district,Q3,3,0,5,5,False

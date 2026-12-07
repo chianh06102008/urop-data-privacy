@@ -1,0 +1,4 @@
+query_id,question,age_min,age_max,postcode,diagnosis
+Q1,How many patients aged 20 through 29 inclusive have Flu?,20,29,*,Flu
+Q2,How many patients younger than 25 have Flu?,0,24,*,Flu
+Q3,How many patients in postcode N1 have Flu?,0,120,N1,Flu

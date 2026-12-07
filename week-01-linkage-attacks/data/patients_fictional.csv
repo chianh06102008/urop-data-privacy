@@ -1,0 +1,13 @@
+name,age,postcode,diagnosis
+Alice,24,N1,Flu
+Ben,27,N2,Flu
+Cora,22,N1,Flu
+Dan,29,N2,Flu
+Ema,31,S1,Flu
+Farid,34,S2,Asthma
+Gia,36,S1,Flu
+Hao,39,S2,Migraine
+Imani,41,N1,Flu
+Jon,44,N2,Asthma
+Kei,46,N1,Migraine
+Lina,49,N2,Asthma
