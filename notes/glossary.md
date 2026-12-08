@@ -2,6 +2,8 @@
 
 Terms I have defined in my own words, A–Z. A term is added only once I have written its definition.
 
+*Week 1 terms: [AI-assisted edit] grammar, plus wording fixes to explicit identifier, sensitive attribute and privacy–utility trade-off after review.*
+
 | Term | In plain words | Example | First seen |
 |---|---|---|---|
 | Candidate | A row in the released table that could belong to the target person (attacker's side). | Alice has 2 candidates in release B | [Week 1](../week-01-linkage-attacks/) |
