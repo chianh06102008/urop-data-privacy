@@ -132,7 +132,7 @@ Released table can hide a change in the data from both attacker and analyst (cha
 
 ## 7. AI use ✍️
 
-In the beginning I asked AI to briefly tell me the concept and what my task is for the week. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with answering the discussion questions and concluding. I also used AI to turn this exercise from a notebook and datas into a structured section for the repo, and also to check for grammar mistakes or summarize/ refine way of illustrating in my answers and takeaways. AI pointed out logic errors in my conclusion and glossary (e.g. Ema in release B, "explicit identifier must be unique"), which I fixed. AI did refine my wording for answers but I refused and only asked it to fix grammar or logic errors.
+In the beginning I asked AI to briefly tell me the concept and what my task is for the week. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with answering the discussion questions and concluding. I also used AI to turn this exercise from a notebook and datas into a structured section for the repo, and also to check for grammar mistakes or summarize way of illustrating in my answers and takeaways. AI pointed out logic errors in my conclusion and glossary (e.g. Ema in release B, "explicit identifier must be unique"), which I fixed. AI did refine my wording for answers but I refused and only asked it to fix grammar or logic errors.
 
 ## 8. Presentation
 Presented at the weekly group meeting on 2026-12-04. I had not made slides for my part, so I shared
