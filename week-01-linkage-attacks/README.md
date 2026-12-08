@@ -100,7 +100,7 @@ candidate rows have three different diagnoses, so hers is not.
 | B | 4 | 0–4 | 3 |
 | C | 4 | 0–4 | 0–5 |
 
-## 4. Discussion ✍️
+## 4. Discussion 
 *[AI-assisted] Questions and answers summarised from my answers in the last section of the
 [notebook](notebook.ipynb) ("5. Discuss your evidence"), which has the full questions and my original wording.*
 
