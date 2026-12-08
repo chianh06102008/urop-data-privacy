@@ -114,7 +114,16 @@ original answers are in the last section of the [notebook](notebook.ipynb) ("5. 
 <!-- 1–2 sentences in your own words. -->
 
 ## 5. My conclusion ✍️
-<!-- No AI here. My answer to discussion question 1 in the notebook can be a starting point. -->
+*[AI-assisted edit: grammar; Ema example corrected from "B and C" to "C" after checking attack_results.csv]*
+
+Removing direct identifiers, or even breaking unique linkage, does not guarantee that a diagnosis cannot be
+inferred from quasi-identifiers (Alice in B and C). When a person's candidates have different diagnoses, the
+person is protected (Ema in C). Generalisation reduces utility but does not guarantee privacy for everyone:
+B makes Q2 less exact while still revealing Alice's diagnosis. A release can also hide a change in the data
+from both the attacker and the analyst: if Alice's age changes from 24 to 25, she stays in the 20–29 band,
+so B and C do not change.
+
+→ Generalising protects some people but makes some counts less useful (the privacy–utility trade-off).
 
 ## 6. Still open
 <!-- From my answers to the discussion questions in the notebook. -->
@@ -123,11 +132,16 @@ original answers are in the last section of the [notebook](notebook.ipynb) ("5. 
 - [ ] I am not really certain what would change if the attacker did not know the person was in the hospital dataset.
 
 ## 7. AI use ✍️
-<!-- Write this yourself: what AI did this week, how you checked it, what you rejected or corrected. 3–5 bullets. -->
+*[AI-assisted edit: grammar]*
+
+At the start I asked AI to briefly explain the concepts and what my task was for the week. For the TODO
+functions, I wrote the code myself and then asked AI to check it; I did the same for my discussion answers
+and conclusion. I also used AI to turn the notebook and data into a structured section for this repo, and to
+check grammar and suggest clearer wording in my answers.
 
 ## 8. Presentation
 Presented at the weekly group meeting on 2026-12-04. I had not made slides for my part, so I shared
 my screen and explained my code for TODO 2–3 live.
 
 ---
-**Terms met this week** (see the [glossary](../notes/glossary.md)): explicit identifier · quasi-identifier · sensitive attribute · record linkage · linkage key · candidate · unique linkage · diagnosis inference · utility · privacy–utility trade-off · count bounds · generalisation
+**Terms met this week** (see the [glossary](../notes/glossary.md)): explicit identifier · quasi-identifier · sensitive attribute · record linkage · candidate · unique linkage · utility · privacy–utility trade-off · count bounds · generalisation

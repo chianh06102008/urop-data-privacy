@@ -27,5 +27,5 @@ Over time the exercise code becomes a pre-release privacy check tool for tabular
 8. Plain, true writing. No slogans.
 
 ## Status (2026-12-08)
-Week 1 imported; my conclusion, AI use and glossary entries still to write.
+Week 1 imported; conclusion, AI use and glossary written. Discussion answers and paper note still to write.
 Week 2 (UROP Week 10) in progress. `tool/` not started (milestone 1: Week 9 functions as a module with tests).
