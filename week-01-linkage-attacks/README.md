@@ -100,19 +100,32 @@ candidate rows have three different diagnoses, so hers is not.
 | B | 4 | 0–4 | 3 |
 | C | 4 | 0–4 | 0–5 |
 
-## 4. My conclusion ✍️
+## 4. Discussion ✍️
+*Questions: [AI-assisted] one-line summaries of the mentor's three discussion questions. Full questions and my
+original answers are in the last section of the [notebook](notebook.ipynb) ("5. Discuss your evidence").*
+
+**Q1. What can the attacker learn?** Follow Alice through A, B and C, and compare her with Ema.
+<!-- 1–2 sentences in your own words. -->
+
+**Q2. What useful information changes?** Why can a release keep one count exact while another becomes a range?
+<!-- 1–2 sentences in your own words. -->
+
+**Q3. What changes with one input?** Alice's age 24 → 25: effect on Q2 and on her candidate counts.
+<!-- 1–2 sentences in your own words. -->
+
+## 5. My conclusion ✍️
 <!-- No AI here. My answer to discussion question 1 in the notebook can be a starting point. -->
 
-## 5. Still open
+## 6. Still open
 <!-- From my answers to the discussion questions in the notebook. -->
 
 - [ ] For Q1, I cannot figure out the remaining risk yet.
 - [ ] I am not really certain what would change if the attacker did not know the person was in the hospital dataset.
 
-## 6. AI use ✍️
+## 7. AI use ✍️
 <!-- Write this yourself: what AI did this week, how you checked it, what you rejected or corrected. 3–5 bullets. -->
 
-## 7. Presentation
+## 8. Presentation
 Presented at the weekly group meeting on 2026-12-04. I had not made slides for my part, so I shared
 my screen and explained my code for TODO 2–3 live.
 
