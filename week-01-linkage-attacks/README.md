@@ -101,17 +101,20 @@ candidate rows have three different diagnoses, so hers is not.
 | C | 4 | 0–4 | 0–5 |
 
 ## 4. Discussion ✍️
-*Questions: [AI-assisted] one-line summaries of the mentor's three discussion questions. Full questions and my
-original answers are in the last section of the [notebook](notebook.ipynb) ("5. Discuss your evidence").*
+*[AI-assisted] Questions and answers summarised from my answers in the last section of the
+[notebook](notebook.ipynb) ("5. Discuss your evidence"), which has the full questions and my original wording.*
 
 **Q1. What can the attacker learn?** Follow Alice through A, B and C, and compare her with Ema.
-<!-- 1–2 sentences in your own words. -->
+
+The attacker can learn a person's exact row when the linkage is unique, or their diagnosis when all candidates share it. So losing a unique match does not hide the diagnosis: Alice loses her unique row in B and C but her diagnosis is still inferred, while Ema in C has candidates with different diagnoses, so hers cannot be inferred.
 
 **Q2. What useful information changes?** Why can a release keep one count exact while another becomes a range?
-<!-- 1–2 sentences in your own words. -->
+
+Each question targets different fields, so blurring a field makes only the questions that use it less certain: Q2 (age under 25) becomes a range from A to B, and Q3 (postcode N1) becomes a range from B to C. Q1 stays exact (4) in all three releases because its 20–29 range matches one age band exactly; its remaining risk is still open (see §6).
 
 **Q3. What changes with one input?** Alice's age 24 → 25: effect on Q2 and on her candidate counts.
-<!-- 1–2 sentences in your own words. -->
+
+If Alice's age changes from 24 to 25, her exact age changes but her band stays 20–29, so only release A changes: Q2 changes in A and stays the same in B and C. What changes if the attacker does not know she is in the dataset is still open (see §6).
 
 ## 5. My conclusion ✍️
 *[AI-assisted edit: grammar; Ema example corrected from "B and C" to "C" after checking attack_results.csv]*
