@@ -117,33 +117,22 @@ Each question targets different fields, so blurring a field makes only the quest
 If Alice's age changes from 24 to 25, her exact age changes but her band stays 20–29, so only release A changes: Q2 changes in A and stays the same in B and C. If the attacker does not know she is in the dataset, they cannot conclude her diagnosis even from a unique linkage (see §6).
 
 ## 5. My conclusion ✍️
-*[AI-assisted edit: grammar; Ema example corrected from "B and C" to "C" after checking attack_results.csv]*
 
-Removing direct identifiers, or even breaking unique linkage, does not guarantee that a diagnosis cannot be
-inferred from quasi-identifiers (Alice in B and C). When a person's candidates have different diagnoses, the
-person is protected (Ema in C). Generalisation reduces utility but does not guarantee privacy for everyone:
-B makes Q2 less exact while still revealing Alice's diagnosis. A release can also hide a change in the data
-from both the attacker and the analyst: if Alice's age changes from 24 to 25, she stays in the 20–29 band,
-so B and C do not change.
+Removing direct identifiers or unique linkage does not guarantee diagnosis cannot be inferred from quasi-identifiers (Alice in released B, C), different diagnosis recorded in a linkage of a patient helps them stay safe from attackers (Ema in C). Generalisation can reduce utility and does not guarantee privacy for everyone (table B make Q2 less exact while still revealing Alice’s diagnosis).
 
-→ Generalising protects some people but makes some counts less useful (the privacy–utility trade-off).
+Released table can hide a change in the data from both attacker and analyst (changing Alice’s age from 24 to 25, she still belongs in the bound 20-29)
+
+-> generalising protects people but makes some counts less useful (privacy-utility tradeoff)
 
 ## 6. Still open
 <!-- From my answers to the discussion questions in the notebook. -->
 
 - [x] What would change if the attacker did not know the person was in the hospital dataset?
-  If the attacker does not know the person is in the hospital records, they cannot conclude the person's
-  diagnosis, even with a unique linkage or when every candidate has the same diagnosis: the matching rows
-  may belong to someone else. Knowing that a person is in the records is itself sensitive information;
-  finding it out is called membership inference. *[AI-assisted edit: grammar]*
+  If the attacker doesn't know the patient is in the hospital records, even if there is a unique linkage or every linkage points to the same diagnosis, cannot conclude the diagnosis of that person, knowing the patient belongs to the record is itself sensitive (membership inference)
 
 ## 7. AI use ✍️
-*[AI-assisted edit: grammar]*
 
-At the start I asked AI to briefly explain the concepts and what my task was for the week. For the TODO
-functions, I wrote the code myself and then asked AI to check it; I did the same for my discussion answers
-and conclusion. I also used AI to turn the notebook and data into a structured section for this repo, and to
-check grammar and suggest clearer wording in my answers.
+In the beginning I asked AI to briefly tell me the concept and what my task is for the week. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with answering the discussion questions and concluding. I also used AI to turn this exercise from a notebook and datas into a structured section for the repo, and also to check for grammar mistakes or summarize/ refine way of illustrating in my answers and takeaways. AI pointed out logic errors in my conclusion and glossary (e.g. Ema in release B, "explicit identifier must be unique"), which I fixed.
 
 ## 8. Presentation
 Presented at the weekly group meeting on 2026-12-04. I had not made slides for my part, so I shared
