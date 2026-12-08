@@ -25,7 +25,3 @@ Over time the exercise code becomes a pre-release privacy check tool for tabular
 6. For exercises and papers, ask guiding questions instead of giving answers, unless I ask you to check or fix.
 7. Small commits after each work session. Never rewrite history to make the work look more regular.
 8. Plain, true writing. No slogans.
-
-## Status (2026-12-08)
-Week 1 imported; conclusion, AI use and glossary written. Discussion answers and paper note still to write.
-Week 2 (UROP Week 10) in progress. `tool/` not started (milestone 1: Week 9 functions as a module with tests).
