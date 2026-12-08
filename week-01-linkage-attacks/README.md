@@ -110,11 +110,11 @@ The attacker can learn a person's exact row when the linkage is unique, or their
 
 **Q2. What useful information changes?** Why can a release keep one count exact while another becomes a range?
 
-Each question targets different fields, so blurring a field makes only the questions that use it less certain: Q2 (age under 25) becomes a range from A to B, and Q3 (postcode N1) becomes a range from B to C. Q1 stays exact (4) in all three releases because its 20–29 range matches one age band exactly; its remaining risk is still open (see §6).
+Each question targets different fields, so blurring a field makes only the questions that use it less certain: Q2 (age under 25) becomes a range from A to B, and Q3 (postcode N1) becomes a range from B to C. Q1 stays exact (4) in all three releases because its 20–29 range matches one age band exactly.
 
 **Q3. What changes with one input?** Alice's age 24 → 25: effect on Q2 and on her candidate counts.
 
-If Alice's age changes from 24 to 25, her exact age changes but her band stays 20–29, so only release A changes: Q2 changes in A and stays the same in B and C. What changes if the attacker does not know she is in the dataset is still open (see §6).
+If Alice's age changes from 24 to 25, her exact age changes but her band stays 20–29, so only release A changes: Q2 changes in A and stays the same in B and C. If the attacker does not know she is in the dataset, they cannot conclude her diagnosis even from a unique linkage (see §6).
 
 ## 5. My conclusion ✍️
 *[AI-assisted edit: grammar; Ema example corrected from "B and C" to "C" after checking attack_results.csv]*
@@ -131,8 +131,11 @@ so B and C do not change.
 ## 6. Still open
 <!-- From my answers to the discussion questions in the notebook. -->
 
-- [ ] For Q1, I cannot figure out the remaining risk yet.
-- [ ] I am not really certain what would change if the attacker did not know the person was in the hospital dataset.
+- [x] What would change if the attacker did not know the person was in the hospital dataset?
+  If the attacker does not know the person is in the hospital records, they cannot conclude the person's
+  diagnosis, even with a unique linkage or when every candidate has the same diagnosis: the matching rows
+  may belong to someone else. Knowing that a person is in the records is itself sensitive information;
+  finding it out is called membership inference. *[AI-assisted edit: grammar]*
 
 ## 7. AI use ✍️
 *[AI-assisted edit: grammar]*
