@@ -4,7 +4,7 @@ Terms I have defined in my own words, A–Z. A term is added only once I have wr
 
 | Term | In plain words | Example | First seen |
 |---|---|---|---|
-| Candidate | a potential row match for a patient’s record (attacker’s side) | Alice has 2 candidates in release B (Alice, Cora) | [Week 1](../week-01-linkage-attacks/) |
+| Candidate | a potential row match for a patient’s record (attacker’s side) | Alice has 2 candidates in release B | [Week 1](../week-01-linkage-attacks/) |
 | Count bounds | the count for exact rows (lower bound) and possible rows (upper bound) | Q2 in release B: lower 0, upper 4 (true count 2) | [Week 1](../week-01-linkage-attacks/) |
 | Explicit identifier | direct identification of a patient (eg: names, IDs,...) | name | [Week 1](../week-01-linkage-attacks/) |
 | Generalisation | the process of blurring information in released data | age 24 → 20–29, postcode N1 → N\* | [Week 1](../week-01-linkage-attacks/) |
