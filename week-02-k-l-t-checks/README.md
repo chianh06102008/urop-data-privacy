@@ -35,7 +35,7 @@ The after part from “Exact duplicates are removed…share a full name” I hav
 Looking at the data:
 There are 7 other fields in the raw intake, the 8th field is screening_result, i reckon this is the sensitive attribute. In contrast to week 9, the sensitive attribute is now divided into 3 classes Not detected, Detected and Inconclusive -> I wonder how is Not Detected different from Inconclusive
 
-As described in the first cell of the notebook, there are four releases, looking at the way these released versions generalise, I think they are the same as A, B, C tables in week 9, the only new one is table D, and the fact that the raw intake has more fields now and the data is scaled from 12 to 60 patients, but still stay fictional
+As described in the first cell of the notebook, there are four releases, looking at the way these released versions generalise, I think they are the same as A, B, C tables in week 9, the only new one is table D, and the fact that the CSVs have more fields now and the data is scaled from 12 to 60 patients, but still stay fictional
 
 After recognizing the sentence “ the companion CSVs let you inspect the 76 raw intake rows and the cleaned table independently.”, I have inspect the two csvs and read the docs again and now I have partly know the answer for my question 2:
 The raw intake is the raw data of the hospital, and the analysis table is the table used to make different released versions, by cleaning the raw intake, so it is indeed different from the released table.
