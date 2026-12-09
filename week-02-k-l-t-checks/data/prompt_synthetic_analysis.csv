@@ -1,0 +1,61 @@
+patient_id,encounter_id,visit_date,facility,name,age,postcode,screening_result
+P001,E001,2026-10-08,CL-B,Nguyễn Hải An,19,N1,Not detected
+P002,E002,2026-10-15,CL-C,Trần Thu Hà,21,N1,Detected
+P003,E003,2026-10-22,CL-A,Nguyễn Gia Huy,22,N1,Detected
+P004,E004,2026-10-03,CL-B,Nguyễn Minh An,24,N1,Detected
+P005,E005,2026-10-10,CL-C,Nguyễn Minh An,24,N1,Detected
+P006,E006,2026-10-17,CL-A,Hoàng Thành Nam,26,N1,Detected
+P007,E007,2026-10-24,CL-B,Nguyễn Quỳnh Anh,27,N1,Detected
+P008,E008,2026-10-05,CL-C,Vũ Hoàng Phúc,28,N1,Detected
+P009,E009,2026-10-12,CL-A,Bùi Thanh Mai,32,N1,Not detected
+P010,E010,2026-10-19,CL-B,Đỗ Vân Anh,34,N1,Inconclusive
+P011,E011,2026-10-26,CL-C,Nguyễn Đức Minh,39,N1,Detected
+P012,E012,2026-10-07,CL-A,Nguyễn Hải Yến,41,N1,Not detected
+P013,E013,2026-10-14,CL-B,Trần Tuấn Kiệt,46,N1,Detected
+P014,E014,2026-10-21,CL-C,Nguyễn Mai Chi,55,N1,Detected
+P015,E015,2026-10-02,CL-A,Phạm Nhật Anh,68,N1,Not detected
+P016,E016,2026-10-09,CL-B,Lê Ngọc Hân,18,N2,Not detected
+P017,E017,2026-10-16,CL-C,Trần Thu Hà,20,N2,Detected
+P018,E018,2026-10-23,CL-A,Nguyễn Minh An,22,N2,Not detected
+P019,E019,2026-10-04,CL-B,Vũ Thu Hà,24,N2,Inconclusive
+P020,E020,2026-10-11,CL-C,Bùi Gia Huy,25,N2,Detected
+P021,E021,2026-10-18,CL-A,Nguyễn Minh An,28,N2,Not detected
+P022,E022,2026-10-25,CL-B,Nguyễn Khánh Vy,29,N2,Detected
+P023,E023,2026-10-06,CL-C,Nguyễn Thành Nam,31,N2,Not detected
+P024,E024,2026-10-13,CL-A,Trần Quỳnh Anh,35,N2,Not detected
+P025,E025,2026-10-20,CL-B,Nguyễn Hoàng Phúc,38,N2,Inconclusive
+P026,E026,2026-10-01,CL-C,Phạm Thanh Mai,40,N2,Detected
+P027,E027,2026-10-08,CL-A,Lê Vân Anh,44,N2,Not detected
+P028,E028,2026-10-15,CL-B,Hoàng Đức Minh,49,N2,Detected
+P029,E029,2026-10-22,CL-C,Nguyễn Hải Yến,57,N2,Not detected
+P030,E030,2026-10-03,CL-A,Vũ Tuấn Kiệt,71,N2,Not detected
+P031,E031,2026-10-10,CL-B,Bùi Mai Chi,20,S1,Detected
+P032,E032,2026-10-17,CL-C,Đỗ Nhật Anh,23,S1,Not detected
+P033,E033,2026-10-24,CL-A,Nguyễn Ngọc Hân,24,S1,Not detected
+P034,E034,2026-10-05,CL-B,Nguyễn Hà My,25,S1,Not detected
+P035,E035,2026-10-12,CL-C,Trần Minh An,26,S1,Detected
+P036,E036,2026-10-19,CL-A,Nguyễn Thu Hà,29,S1,Not detected
+P037,E037,2026-10-26,CL-B,Phạm Gia Huy,30,S1,Detected
+P038,E038,2026-10-07,CL-C,Lê Bảo Linh,32,S1,Inconclusive
+P039,E039,2026-10-14,CL-A,Hoàng Khánh Vy,33,S1,Inconclusive
+P040,E040,2026-10-21,CL-B,Nguyễn Thành Nam,39,S1,Detected
+P041,E041,2026-10-02,CL-C,Vũ Quỳnh Anh,41,S1,Not detected
+P042,E042,2026-10-09,CL-A,Bùi Hoàng Phúc,47,S1,Not detected
+P043,E043,2026-10-16,CL-B,Đỗ Thanh Mai,51,S1,Detected
+P044,E044,2026-10-23,CL-C,Nguyễn Vân Anh,58,S1,Detected
+P045,E045,2026-10-04,CL-A,Nguyễn Đức Minh,74,S1,Inconclusive
+P046,E046,2026-10-11,CL-B,Trần Hải Yến,19,S2,Not detected
+P047,E047,2026-10-18,CL-C,Trần Thu Hà,22,S2,Inconclusive
+P048,E048,2026-10-25,CL-A,Phạm Mai Chi,23,S2,Not detected
+P049,E049,2026-10-06,CL-B,Lê Nhật Anh,25,S2,Detected
+P050,E050,2026-10-13,CL-C,Hoàng Ngọc Hân,27,S2,Not detected
+P051,E051,2026-10-20,CL-A,Nguyễn Hà My,28,S2,Detected
+P052,E052,2026-10-01,CL-B,Vũ Minh An,31,S2,Not detected
+P053,E053,2026-10-08,CL-C,Bùi Thu Hà,32,S2,Detected
+P054,E054,2026-10-15,CL-A,Đỗ Gia Huy,37,S2,Not detected
+P055,E055,2026-10-22,CL-B,Nguyễn Bảo Linh,42,S2,Detected
+P056,E056,2026-10-03,CL-C,Nguyễn Khánh Vy,44,S2,Detected
+P057,E057,2026-10-10,CL-A,Trần Thành Nam,50,S2,Not detected
+P058,E058,2026-10-17,CL-B,Nguyễn Quỳnh Anh,59,S2,Detected
+P059,E059,2026-10-24,CL-C,Phạm Hoàng Phúc,63,S2,Not detected
+P060,E060,2026-10-05,CL-A,Lê Thanh Mai,72,S2,Inconclusive
