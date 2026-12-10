@@ -53,6 +53,24 @@ I have corrected my wordings and exclude wrong assumptions, and know PROMPT is n
 
 ## 3. Work and results
 
+### What each check means (after the TODOs)
+
+K: the minimum length of each group, grouped by same age bound and area (quasi-identifiers)
+If K is one, which means there is a group with only one row -> there exists unique linkage -> attacker can infer sensitive attribute, assuming they know the patient’s age, postcode and membership (I cannot verify this assumption by since I did not find where it is stated in the notebook or the docs)
+Therefore, the threshold proposed is K >= 2
+
+L: the minimum distinct results within each group
+even if there is no unique linkage, sensitive attribute can still be inferred (from week 1), therefore L is a second threshold to check the privacy of each released table. If L is one, there is one group which have the same result -> result can be inferred.
+Therefore, the threshold proposed is L >= 2
+
+T: the maximum distance between the result distribution of a group and the result distribution of the whole table, over all groups
+even if a group has at least two distinct results (L >= 2), the proportions in that group can be very different from the whole table -> the attacker can infer the patient’s sensitive attribute more confidently just by knowing which group the patient is in. This works both ways: a group with much more Detected than the whole table, or with no Detected at all, both tell the attacker something.
+The whole table’s distribution is the same in every release (generalisation only blurs age and area, not the results), so it is treated as what everyone already knows, and T measures how much more the attacker learns from the group.
+The distance is the total variation distance: for each result, take the absolute difference between the group’s proportion and the whole table’s proportion, add them and divide by 2. It is 0 when the group looks like the whole table and 1 when it is completely different. Results with zero count in the group are still counted.
+Therefore, the threshold proposed is T <= 0.30
+
+-> in week 1, we check each case to see if the attacker side can infer patient’s diagnosis, in week 2, we combine them to turn into thresholds that can measure the privacy of each released table
+
 ## 4. My conclusion ✍️
 
 ## 5. Still open
