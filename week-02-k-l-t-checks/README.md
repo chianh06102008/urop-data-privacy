@@ -106,6 +106,15 @@ Therefore, the threshold proposed is T <= 0.30
 
 ## 4. My conclusion ✍️
 
-## 5. AI use ✍️
+this week linked directly to the previous week, where each personal case we looked at (Alice, Ema in week 1) turned into measurable thresholds for testing each released versions. k-annonimity looks for unique linkage (k >= 2), and l-diversity looks for diversity in each group, assuring that the sensitive attribute cannot be inferred (l >= 2). a new concept is introduced: t-closeness: a mixture of results is not enough, the attacker can still find which result is likely if the group proportions is not close to the overall proportion. these 3 concepts are the basic before getting to data privacy related research work.
 
-## 6. Presentation
+## 5. Still open
+
+- [ ] the thresholds provided for k,l,t in this exercise by my mentor, but they can vary for different purposes in different circumstances
+- [ ] I suggest to myself to write the code to clean the csv files provided by identifying repeated patients ID and conflicting latest-date to understand more about the preprocessing data part, which was not demonstrated specifically in this exercise
+
+## 6. AI use ✍️
+
+In the beginning I asked AI to briefly tell me the concept and what my task is for the week. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with answering the discussion questions and concluding. I also used AI to turn this exercise from a notebook and datas into a structured section for the repo, and also to check for grammar mistakes or summarize way of illustrating in my answers and takeaways.
+
+## 7. Presentation
