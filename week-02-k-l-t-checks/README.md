@@ -106,8 +106,6 @@ Therefore, the threshold proposed is T <= 0.30
 
 ## 4. My conclusion ✍️
 
-## 5. Still open
+## 5. AI use ✍️
 
-## 6. AI use ✍️
-
-## 7. Presentation
+## 6. Presentation

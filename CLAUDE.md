@@ -7,12 +7,10 @@ Talk to me in Vietnamese. Everything in the repo is written in English.
 ## What this repo is
 My work on the weekly UROP privacy exercises, one folder per exercise (`week-NN-<topic>`, numbered from 1;
 week 1 = UROP Week 9). The first line of each week README gives the UROP week and dates.
-Over time the exercise code becomes a pre-release privacy check tool for tabular data in `tool/`.
 
 ## Structure
 - `week-NN-<topic>/` README (task, who wrote what, results, my conclusion, AI use), `notebook.ipynb`,
   `data/` (mentor's fictional CSVs), `results/`, `img/`
-- `tool/` the tool (`privacy_audit/` package + `tests/`); plan in `tool/README.md`
 - `notes/glossary.md` terms I have defined myself; `notes/papers/` paper notes, linked by DOI
 
 ## Rules for Claude
