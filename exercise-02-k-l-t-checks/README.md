@@ -118,3 +118,6 @@ this week linked directly to the previous week, where each personal case we look
 In the beginning I asked AI to briefly tell me the concept and what my task is for the week, and how it links to week 1. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with my notes and concluding. AI pointed out some limitations of my implementation and that two of my comments were not accurate, which I fixed myself. I also used AI to turn this exercise from a notebook and data into a structured section for the repo, to write parts of the explanations in this README and to make my slides from my notebook, and also to check for grammar mistakes or summarize way of illustrating in my answers and takeaways.
 
 ## 7. Presentation
+Presented at the weekly group meeting on 2026-12-11. My slides: two catch-up slides for exercise 1 (linking and
+inferring, attack results) and one slide for this exercise (groups with at least 2 patients that still reveal one
+result, compared with a smaller group that has two results).

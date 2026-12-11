@@ -10,7 +10,7 @@ The UROP week and dates are on the first line of each exercise's README.
 | Folder | UROP week | Topic | Status |
 |---|---|---|---|
 | [exercise-01-linkage-attacks](exercise-01-linkage-attacks/) | Week 9 · 2026-11-23 → 27 | Linkage attacks: privacy and utility of three releases of a 12-row table | Done |
-| [exercise-02-k-l-t-checks](exercise-02-k-l-t-checks/) | Week 10 · 2026-12-07 → 11 | k-anonymity, ℓ-diversity, t-closeness; cleaning raw data | Presented 2026-12-11; write-up in progress |
+| [exercise-02-k-l-t-checks](exercise-02-k-l-t-checks/) | Week 10 · 2026-12-07 → 11 | k-anonymity, ℓ-diversity, t-closeness; cleaning raw data | Done |
 
 ## Running the exercises
 
