@@ -1,4 +1,4 @@
-# data-privacy
+# urop-data-privacy
 
 Exercises from my UROP Volunteer project on data privacy (VinUni, Fall 2026).
 
