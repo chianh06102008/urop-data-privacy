@@ -1,17 +1,50 @@
-*UROP Week 10 · started 2026-12-07*
+*UROP Week 10 · 2026-12-07 → 2026-12-11*
 
 # Week 2 — k-anonymity, ℓ-diversity and t-closeness checks
 
 **Type:** coding exercise (Python) · **Paper:** Li, Li & Venkatasubramanian 2007, see [notes/papers](../notes/papers/README.md) (§§2–4, Equal Distance in §5.2)
 
 ## 0. The task
-<!-- What the exercise asks, which part is mine. Thresholds in the exercise: k ≥ 2, ℓ ≥ 2, t ≤ 0.30. -->
+*[AI-assisted]*
+
+A fictional screening dataset of 60 patients (age, postcode, screening result) is published in four versions.
+The screening result (Detected / Not detected / Inconclusive) is the sensitive attribute.
+
+| Release | Age | Location |
+|---|---|---|
+| A | exact | exact postcode (e.g. N1) |
+| B | 10-year band | exact postcode |
+| C | 10-year band | district only (e.g. N\*) |
+| D | under 25 / 25 and over | district only |
+
+Rows with the same published age bounds and area form a group (equivalence class). Each release is checked
+with three measures, using the thresholds set for this exercise:
+
+- **k**: size of the smallest group (k ≥ 2)
+- **ℓ**: smallest number of different results in a group (distinct ℓ ≥ 2)
+- **t**: largest distance between a group's mix of results and the whole table's mix (t ≤ 0.30)
+
+Utility is measured with the same three counting queries as week 1 (Q1–Q3, counting Detected results).
+The 60-row table was cleaned from a raw intake of 76 rows from three fictional clinics: exact duplicates
+removed, then the latest valid encounter per patient kept.
+
+The notebook had three functions to complete: TODO 1 `min_group_size` (Teammate A), TODO 2
+`min_distinct_results` (my part) and TODO 3 `distance` (Teammate B). My part also included finding a group
+with at least two patients that still reveals one result. As in week 1, I did all three TODOs.
 
 How it continues from [week 1](../week-01-linkage-attacks/): same releases A–C plus a new release D,
 same queries Q1–Q3, 60 patients instead of 12, and a raw table that needs cleaning first.
 
+Files: [notebook.ipynb](notebook.ipynb) · [data/](data/)
+
 ### Who wrote what
-<!-- Fill in once the work is done. -->
+
+| Part | Author |
+|---|---|
+| Exercise text, starter code (releases, grouping, `query_bounds`, comparison cell, demo check), the two CSV files in `data/`, meeting questions | Mentor (fictional data) |
+| Code for all three TODOs, comments on the starter code | Me |
+| Loop that lists groups with at least 2 patients and one result; the worked example and trade-off cells | Me |
+| Parts of this README marked *[AI-assisted]* | Me, with AI help |
 
 ## 1. Before I start ✍️
 

@@ -9,8 +9,8 @@ The original UROP week and dates are on the first line of each week's README.
 
 | Folder | UROP week | Topic | Status |
 |---|---|---|---|
-| [week-01-linkage-attacks](week-01-linkage-attacks/) | Week 9 · 2026-11-23 → 27 | Linkage attacks: privacy and utility of three releases of a 12-row table | Done; write-up in progress |
-| [week-02-k-l-t-checks](week-02-k-l-t-checks/) | Week 10 | k-anonymity, ℓ-diversity, t-closeness; cleaning raw data | In progress |
+| [week-01-linkage-attacks](week-01-linkage-attacks/) | Week 9 · 2026-11-23 → 27 | Linkage attacks: privacy and utility of three releases of a 12-row table | Done |
+| [week-02-k-l-t-checks](week-02-k-l-t-checks/) | Week 10 · 2026-12-07 → 11 | k-anonymity, ℓ-diversity, t-closeness; cleaning raw data | Presented 2026-12-11; write-up in progress |
 
 ## The tool (planned)
 
