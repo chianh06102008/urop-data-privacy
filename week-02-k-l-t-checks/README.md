@@ -115,6 +115,6 @@ this week linked directly to the previous week, where each personal case we look
 
 ## 6. AI use ✍️
 
-In the beginning I asked AI to briefly tell me the concept and what my task is for the week. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with answering the discussion questions and concluding. I also used AI to turn this exercise from a notebook and datas into a structured section for the repo, and also to check for grammar mistakes or summarize way of illustrating in my answers and takeaways.
+In the beginning I asked AI to briefly tell me the concept and what my task is for the week, and how it links to week 1. Then, for coding TO-DO functions in the notebook, I write the code myself and then ask AI to verify it, and the same goes on with my notes and concluding. AI pointed out some limitations of my implementation and that two of my comments were not accurate, which I fixed myself. I also used AI to turn this exercise from a notebook and data into a structured section for the repo, to write parts of the explanations in this README and to make my slides from my notebook, and also to check for grammar mistakes or summarize way of illustrating in my answers and takeaways.
 
 ## 7. Presentation
