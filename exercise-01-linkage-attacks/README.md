@@ -1,6 +1,6 @@
 *UROP Week 9 · 2026-11-23 → 2026-11-27*
 
-# Week 1 — Linkage attacks: privacy and utility of three data releases
+# Exercise 1 — Linkage attacks: privacy and utility of three data releases
 
 **Type:** coding exercise (Python) · **Paper:** Fung et al. 2010, see [notes/papers](../notes/papers/README.md) (Table II, §§2.1–2.2, §4)
 
