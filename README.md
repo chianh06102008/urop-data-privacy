@@ -11,6 +11,7 @@ The UROP week and dates are on the first line of each exercise's README.
 |---|---|---|---|
 | [exercise-01-linkage-attacks](exercise-01-linkage-attacks/) | Week 9 · 2026-11-23 → 27 | Linkage attacks: privacy and utility of three releases of a 12-row table | Done |
 | [exercise-02-k-l-t-checks](exercise-02-k-l-t-checks/) | Week 10 · 2026-12-07 → 11 | k-anonymity, ℓ-diversity, t-closeness; cleaning raw data | Done |
+| [exercise-03-differential-privacy](exercise-03-differential-privacy/) | Week 11 · 2026-12-14 → 18 | Laplace noise on three counts over linked tables; error vs ε | In progress |
 
 ## Running the exercises
 
